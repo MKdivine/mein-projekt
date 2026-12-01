@@ -4,7 +4,6 @@ const content = document.getElementById("count");
 let number = 0;
 
 increase.addEventListener("click", function () {
-
     content.textContent = `${number} + 1`;
     content.classList.add("fade-element");
     number++;
@@ -12,7 +11,7 @@ increase.addEventListener("click", function () {
         setTimeout(() => {
             content.classList.remove("fade-element");
             content.textContent = number;
-        }, 500);
+        }, 400);
     }
 })
 
