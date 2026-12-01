@@ -3,16 +3,15 @@ const content = document.getElementById("count");
 
 let number = 0;
 
-increase.addEventListener("click", function () {
+increase.addEventListener("click",  () => {
     content.textContent = `${number} + 1`;
     content.classList.add("fade-element");
     number++;
-    if (content.classList.contains("fade-element")) {
-        setTimeout(() => {
+    
+    setTimeout(() => {
             content.classList.add("visible");
             content.textContent = number;
         }, 1000);
-    }
 })
 
 
