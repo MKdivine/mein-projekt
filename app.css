@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: rgb(23, 23, 231);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 4rem;
+  text-shadow: 2px 2px black;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#increase {
+    width: 100px;
+    height: 50px;
+    background-color: lightgreen;
+    border-radius: 12px;
+    font-size: 18px;
+    text-shadow: 1px 1px black;
+}
+
+.counter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightblue;
+  height: 100vh;
+  justify-content: center;
+  background-image: linear-gradient(to right, #00c6ff, #0072ff);
+}
+
+#count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(22, 202, 79);
+  text-shadow: 2px 2px black;
+  font-size: 24px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-top: 5px;
+}
+.fade-element {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+
+.fade-element.visible {
+  opacity: 1;
+  visibility: visible;
+}   
