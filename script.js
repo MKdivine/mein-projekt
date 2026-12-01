@@ -1,9 +1,11 @@
 const increase = document.getElementById("increase");
 const content = document.getElementById("count");
+const box = document.ge
 
 let number = 0;
 
 increase.addEventListener("click",  () => {
+
     content.textContent = `${number} + 1`;
     content.classList.add("fade-element");
     number++;
@@ -12,6 +14,7 @@ increase.addEventListener("click",  () => {
             content.classList.add("visible");
             content.textContent = number;
         }, 1000);
+
 })
 
 

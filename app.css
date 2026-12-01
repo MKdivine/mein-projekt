@@ -24,7 +24,7 @@ h1 {
     text-shadow: 1px 1px rgb(42, 177, 117);
 }
 
-.counter {
+#counter {
   display: flex;
   flex-direction: column;
   align-items: center;
