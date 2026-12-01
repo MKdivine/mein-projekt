@@ -9,9 +9,9 @@ increase.addEventListener("click", function () {
     number++;
     if (content.classList.contains("fade-element")) {
         setTimeout(() => {
-            content.classList.remove("fade-element");
+            content.classList.add("visible");
             content.textContent = number;
-        }, 400);
+        }, 1000);
     }
 })
 
