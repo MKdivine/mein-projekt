@@ -3,13 +3,11 @@ const content = document.getElementById("count");
 
 let number = 0;
 
-
 increase.addEventListener("click", function () {
-
     //content.textContent = `${number} + 1`;
     //content.classList.add("fade-element");
+    number ++;
     content.textContent = number;
-    number++;
-    content.classList.add("visible");
-
+    
+   //content.classList.add("visible");
 });
