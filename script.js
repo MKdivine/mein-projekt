@@ -30,7 +30,14 @@ decrease.addEventListener("click",  () => {
         content.classList.add("visible");
         content.textContent = number;
     }, 1000);
-
+    
+    if (number < 0 ) {
+    content.textContent = "not allowed";
+      setTimeout(() => {
+        content.classList.add("visible");
+        content.textContent = 0;
+    }, 1000);
+}
 })
 
 reset.addEventListener("click",  () => {
@@ -42,13 +49,6 @@ reset.addEventListener("click",  () => {
         content.classList.add("visible");
         content.textContent = number;
     }, 1000);
-
+   
 })
 
-if (number < 0 ) {
-    content.textContent = "not allowed";
-      setTimeout(() => {
-        content.classList.add("visible");
-        content.textContent = 0;
-    }, 1000);
-}
