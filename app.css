@@ -2,8 +2,13 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  
 }
-
+body {
+  background-image: linear-gradient(to right, #00c6ff, #1958aa);
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 h1 {
   color: rgba(81, 236, 4, 0.685);
   display: flex;
@@ -15,35 +20,34 @@ h1 {
   line-height: 1.5;
 }
 
-#increase {
-    width: 100px;
+.increase, .decrease, .reset {
+    width: 90px;
     height: 50px;
     background-color: lightgreen;
-    border-radius: 12px;
+    border-radius: 10px;
     font-size: 18px;
     text-shadow: 1px 1px rgb(42, 177, 117);
 }
 
-#counter {
+.app {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: lightblue;
-  height: 100vh;
-  justify-content: center;
-  background-image: linear-gradient(to right, #00c6ff, #1958aa);
+  margin-top: 50px;
 }
 
-#count {
+.count {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
+  flex-direction: row;
   align-items: center;
   color: rgb(22, 202, 79);
   text-shadow: 2px 2px black;
-  font-size: 24px;
+  font-size: 40px;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  margin-top: 5px;
 }
+
+
 .fade-element {
   opacity: 0;
   visibility: hidden;

@@ -1,8 +1,11 @@
-const increase = document.getElementById("increase");
-const content = document.getElementById("count");
-const box = document.ge
+const increase = document.querySelector(".increase");
+const decrease = document.querySelector(".decrease");
+const reset = document.querySelector(".reset");
+const content = document.querySelector(".count");
+const box = document.querySelector(".app");
 
 let number = 0;
+
 
 increase.addEventListener("click",  () => {
 
@@ -11,12 +14,41 @@ increase.addEventListener("click",  () => {
     number++;
     
     setTimeout(() => {
+            
             content.classList.add("visible");
             content.textContent = number;
         }, 1000);
 
 })
 
+decrease.addEventListener("click",  () => {
 
+    content.textContent = `${number} - 1`;
+    content.classList.add("fade-element");
+    number--;
+    setTimeout(() => {
+        content.classList.add("visible");
+        content.textContent = number;
+    }, 1000);
 
-//Fertig, wenn die Zahl bei jedem Klick sichtbar aus- und wieder einblendet, nicht nur beim ersten. Hinweis: Eine Transition braucht einen Vorher- und einen Nachher-Zustand. Bei dir werden beide Klassen im selben Moment gesetzt, und ab dem zweiten Klick sind sie schon vorhanden. Begriffe zum Nachschlagen: classList.remove, classList.toggle, setTimeout, transitionend.
+})
+
+reset.addEventListener("click",  () => {
+
+    content.textContent = `Reset`;
+    content.classList.add("fade-element");
+    number = 0;
+    setTimeout(() => {
+        content.classList.add("visible");
+        content.textContent = number;
+    }, 1000);
+
+})
+
+if (number < 0 ) {
+    content.textContent = "not allowed";
+      setTimeout(() => {
+        content.classList.add("visible");
+        content.textContent = 0;
+    }, 1000);
+}
